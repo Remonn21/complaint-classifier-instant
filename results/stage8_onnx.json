@@ -1,0 +1,59 @@
+{
+  "sizes_mb": {
+    "pytorch_safetensors": 267.8,
+    "onnx_fp32": 267.9,
+    "onnx_int8_per_tensor": 67.4,
+    "onnx_int8_per_channel": 67.6
+  },
+  "tokenizer_same_pieces": "500 of 500",
+  "agreement_500_valid": {
+    "fp32_max_prob_difference": 0.0,
+    "fp32_same_team": 1.0,
+    "int8_max_prob_difference": 0.25333,
+    "int8_mean_prob_difference": 0.00781,
+    "int8_same_team": 0.982
+  },
+  "pytorch_valid_macro_f1": 0.8397,
+  "int8_valid": {
+    "per_tensor": {
+      "macro_f1": 0.8338,
+      "drop": 0.0059,
+      "accuracy": 0.8422,
+      "passes": false
+    },
+    "per_channel": {
+      "macro_f1": 0.8372,
+      "drop": 0.0025,
+      "accuracy": 0.8453,
+      "passes": true
+    }
+  },
+  "rule": "keep int8 if valid macro F1 drops 0.005 or less",
+  "in_app": "per_channel",
+  "in_app_per_class_f1": {
+    "credit_card": 0.7952,
+    "credit_reporting": 0.8733,
+    "debt_collection": 0.797,
+    "mortgages_and_loans": 0.8455,
+    "retail_banking": 0.8752
+  },
+  "cpu_ms_2_threads": {
+    "pytorch_fp32": {
+      "median": 39.7,
+      "p95": 125.8
+    },
+    "onnx_fp32": {
+      "median": 33.6,
+      "p95": 117.9
+    },
+    "onnx_int8_per_channel": {
+      "median": 12.9,
+      "p95": 44.0
+    }
+  },
+  "app_files": [
+    "distilbert_int8.onnx",
+    "labels.json",
+    "tokenizer.json"
+  ]
+}

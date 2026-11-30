@@ -1,0 +1,58 @@
+Kaggle run of 2026-11-19, stages 1 to 3, CPU. Pasted from the notebook output.
+The two lone numbers the notebook printed (1171 and 230447) were only the character counts returned by write_text, not results.
+
+== Stage 1 ==
+file: /kaggle/input/datasets/shashwatwork/consume-complaints-dataset-fo-nlp/complaints_processed.csv
+(162421, 3)
+['Unnamed: 0', 'product', 'narrative']
+missing {'text': 10, 'label': 0} | empty 0 | duplicate texts 37939 | same text, different label 172
+label
+credit_reporting       56.1
+debt_collection        14.3
+mortgages_and_loans    11.7
+credit_card             9.6
+retail_banking          8.3
+
+words per complaint
+count    162411.000000
+mean         80.232798
+std         108.872213
+min           1.000000
+50%          50.000000
+90%         168.000000
+95%         240.000000
+99%         525.000000
+max        2685.000000
+
+already clean (5,000 random complaints)
+{
+  "has_uppercase": 0.0,
+  "has_digit": 0.0,
+  "has_punctuation": 0.0,
+  "has_xxxx": 0.0286,
+  "mean_stopword_share": 0.12407176989296327
+}
+
+sample, mortgages_and_loans: "... asked documentation showing owe le sho..."
+sample, debt_collection: "... fair debt collection practice act ..."
+
+== Stage 2 ==
+BEFORE: called acima ask bill hold payment told date put block account needed call restart payment send mail sent eft bank amount told would plus bank fee kept going follows ask bank stop acima said could cal
+AFTER:  called acima ask bill hold payment told date block account needed call restart payment send mail sent eft bank amount told plus bank fee kept going follows ask bank stop acima said called asima told d
+
+162411 -> 122854 rows | empty after clean 7 | ambiguous rows 3376
+                     train  valid   test
+label
+credit_reporting     44.60  44.60  44.60
+debt_collection      17.05  17.05  17.05
+mortgages_and_loans  15.22  15.22  15.22
+credit_card          12.17  12.17  12.18
+retail_banking       10.96  10.96  10.95
+class weight {'credit_card': 1.643, 'credit_reporting': 0.448, 'debt_collection': 1.173, 'mortgages_and_loans': 1.314, 'retail_banking': 1.826}
+
+== Stage 3 ==
+max len 230 | vocab 20000 | first words ['', '[UNK]', 'account', 'credit', 'report', 'payment', 'information', 'time', 'loan', 'company', 'card', 'bank']
+example (valid row 0):
+looking credit report noticed fraudulent account belong authorized contract business company notice dispute pursuant fair credit reporting act fcra section subsection following account listed choice r
+[533   3   4 345  62   2 321 336 153  92   9 109  21 527 105   3  13  76 125  98] ... [0 0 0 0 0 0 0 0 0 0]
+unknown words in valid 0.51% | complaints cut 4.35%

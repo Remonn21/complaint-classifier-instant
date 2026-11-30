@@ -1,0 +1,73 @@
+{
+  "rows_before": 162411,
+  "empty_after_clean": 7,
+  "ambiguous_rows_dropped": 3376,
+  "rows_after_dedup": 122854,
+  "classes": [
+    "credit_card",
+    "credit_reporting",
+    "debt_collection",
+    "mortgages_and_loans",
+    "retail_banking"
+  ],
+  "pile_sizes": {
+    "train": 98283,
+    "valid": 12285,
+    "test": 12286
+  },
+  "class_percent_per_pile": {
+    "train": {
+      "credit_reporting": 44.6,
+      "debt_collection": 17.05,
+      "mortgages_and_loans": 15.22,
+      "credit_card": 12.17,
+      "retail_banking": 10.96
+    },
+    "valid": {
+      "credit_reporting": 44.6,
+      "debt_collection": 17.05,
+      "mortgages_and_loans": 15.22,
+      "credit_card": 12.17,
+      "retail_banking": 10.96
+    },
+    "test": {
+      "credit_reporting": 44.6,
+      "debt_collection": 17.05,
+      "mortgages_and_loans": 15.22,
+      "credit_card": 12.18,
+      "retail_banking": 10.95
+    }
+  },
+  "class_weight": {
+    "credit_card": 1.643,
+    "credit_reporting": 0.4484,
+    "debt_collection": 1.1728,
+    "mortgages_and_loans": 1.3141,
+    "retail_banking": 1.8256
+  },
+  "clean_words": {
+    "count": 98283.0,
+    "mean": 77.1,
+    "std": 99.1,
+    "min": 1.0,
+    "50%": 51.0,
+    "95%": 222.0,
+    "99%": 446.0,
+    "max": 2400.0
+  },
+  "examples": [
+    {
+      "before": "made purchase paypal account making purchase found retailer lied location said u online retailer located utah making purchase processing payment paypal discovered lie company origin immediately alerted paypal requested payment cancelled paypal denied request went check order status gave alert site r",
+      "after": "purchase paypal account making purchase retailer lied location said online retailer located utah making purchase processing payment paypal discovered lie company origin immediately alerted paypal requested payment cancelled paypal denied request went check order status gave alert site refiled compla"
+    },
+    {
+      "before": "made several attempt experian fix credit rating due incorrect reporting credit usage credit card balance experian reported utilized card called made several dispute want updated asap",
+      "after": "attempt experian fix credit rating incorrect reporting credit usage credit card balance experian reported utilized card called dispute want updated asap"
+    },
+    {
+      "before": "u sm bus admin oda made business loan inquiry checking experian credit file",
+      "after": "sm bus admin oda business loan inquiry checking experian credit file"
+    }
+  ],
+  "stop_words_count": 314
+}

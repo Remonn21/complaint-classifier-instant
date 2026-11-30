@@ -1,0 +1,80 @@
+{
+  "max_len": 230,
+  "vocab_size": 20000,
+  "unique_words_in_train": 41394,
+  "train_words_covered_by_vocab": 0.9967,
+  "valid_unknown_word_share": 0.0051,
+  "valid_complaints_cut": 0.0435,
+  "top_words": [
+    "account",
+    "credit",
+    "report",
+    "payment",
+    "information",
+    "time",
+    "loan",
+    "company",
+    "card",
+    "bank",
+    "debt",
+    "reporting",
+    "day",
+    "received",
+    "letter",
+    "told",
+    "sent",
+    "call",
+    "called",
+    "dispute",
+    "number",
+    "balance",
+    "date",
+    "month",
+    "collection",
+    "consumer",
+    "amount",
+    "paid",
+    "late",
+    "said"
+  ],
+  "example": {
+    "text": "looking credit report noticed fraudulent account belong authorized contract business company notice dispute pursuant fair credit reporting act fcra section subsection following account listed choice recovery",
+    "ids_first_20": [
+      533,
+      3,
+      4,
+      345,
+      62,
+      2,
+      321,
+      336,
+      153,
+      92,
+      9,
+      109,
+      21,
+      527,
+      105,
+      3,
+      13,
+      76,
+      125,
+      98
+    ],
+    "padding_zeros": 204
+  },
+  "shapes": {
+    "X_train": [
+      98283,
+      230
+    ],
+    "X_valid": [
+      12285,
+      230
+    ],
+    "X_test": [
+      12286,
+      230
+    ]
+  }
+}

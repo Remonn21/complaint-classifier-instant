@@ -1,0 +1,56 @@
+{
+  "file": "complaints_processed.csv",
+  "rows_in_file": 162421,
+  "columns": [
+    "Unnamed: 0",
+    "product",
+    "narrative"
+  ],
+  "missing": {
+    "text": 10,
+    "label": 0
+  },
+  "empty_text": 0,
+  "rows_kept": 162411,
+  "duplicate_texts": 37939,
+  "texts_with_conflicting_labels": 172,
+  "classes": {
+    "credit_reporting": 91172,
+    "debt_collection": 23148,
+    "mortgages_and_loans": 18990,
+    "credit_card": 15566,
+    "retail_banking": 13535
+  },
+  "class_percent": {
+    "credit_reporting": 56.14,
+    "debt_collection": 14.25,
+    "mortgages_and_loans": 11.69,
+    "credit_card": 9.58,
+    "retail_banking": 8.33
+  },
+  "words": {
+    "count": 162411.0,
+    "mean": 80.2,
+    "std": 108.9,
+    "min": 1.0,
+    "50%": 50.0,
+    "90%": 168.0,
+    "95%": 240.0,
+    "99%": 525.0,
+    "max": 2685.0
+  },
+  "words_median_by_class": {
+    "credit_card": 72.0,
+    "credit_reporting": 41.0,
+    "debt_collection": 51.0,
+    "mortgages_and_loans": 84.0,
+    "retail_banking": 65.0
+  },
+  "already_clean": {
+    "has_uppercase": 0.0,
+    "has_digit": 0.0,
+    "has_punctuation": 0.0,
+    "has_xxxx": 0.0286,
+    "mean_stopword_share": 0.12407176989296327
+  }
+}

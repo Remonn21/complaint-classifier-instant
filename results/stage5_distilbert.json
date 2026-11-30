@@ -1,0 +1,177 @@
+{
+  "model": "distilbert-base-uncased",
+  "params": 66957317,
+  "max_pieces": 256,
+  "valid_median_pieces": 66.0,
+  "valid_cut_share": 0.058,
+  "train_minutes": 37.2,
+  "size_mb": 268.6,
+  "train_loss": [
+    {
+      "step": 200,
+      "epoch": 0.13,
+      "loss": 1.2481
+    },
+    {
+      "step": 400,
+      "epoch": 0.26,
+      "loss": 0.5888
+    },
+    {
+      "step": 600,
+      "epoch": 0.39,
+      "loss": 0.5144
+    },
+    {
+      "step": 800,
+      "epoch": 0.52,
+      "loss": 0.5003
+    },
+    {
+      "step": 1000,
+      "epoch": 0.65,
+      "loss": 0.4935
+    },
+    {
+      "step": 1200,
+      "epoch": 0.78,
+      "loss": 0.4608
+    },
+    {
+      "step": 1400,
+      "epoch": 0.91,
+      "loss": 0.4518
+    },
+    {
+      "step": 1600,
+      "epoch": 1.04,
+      "loss": 0.4156
+    },
+    {
+      "step": 1800,
+      "epoch": 1.17,
+      "loss": 0.3917
+    },
+    {
+      "step": 2000,
+      "epoch": 1.3,
+      "loss": 0.3834
+    },
+    {
+      "step": 2200,
+      "epoch": 1.43,
+      "loss": 0.3848
+    },
+    {
+      "step": 2400,
+      "epoch": 1.56,
+      "loss": 0.3699
+    },
+    {
+      "step": 2600,
+      "epoch": 1.69,
+      "loss": 0.3886
+    },
+    {
+      "step": 2800,
+      "epoch": 1.82,
+      "loss": 0.3724
+    },
+    {
+      "step": 3000,
+      "epoch": 1.95,
+      "loss": 0.3753
+    }
+  ],
+  "epochs": [
+    {
+      "eval_loss": 0.443,
+      "eval_accuracy": 0.8301,
+      "eval_macro_f1": 0.8211,
+      "epoch": 1.0
+    },
+    {
+      "eval_loss": 0.4146,
+      "eval_accuracy": 0.8486,
+      "eval_macro_f1": 0.8397,
+      "epoch": 2.0
+    }
+  ],
+  "valid": {
+    "accuracy": 0.8486,
+    "macro_precision": 0.8238,
+    "macro_recall": 0.8593,
+    "macro_f1": 0.8397,
+    "weighted_f1": 0.85,
+    "per_class": {
+      "credit_card": {
+        "precision": 0.7525,
+        "recall": 0.8401,
+        "f1-score": 0.7939,
+        "support": 1495.0
+      },
+      "credit_reporting": {
+        "precision": 0.933,
+        "recall": 0.8283,
+        "f1-score": 0.8775,
+        "support": 5479.0
+      },
+      "debt_collection": {
+        "precision": 0.7669,
+        "recall": 0.8372,
+        "f1-score": 0.8005,
+        "support": 2095.0
+      },
+      "mortgages_and_loans": {
+        "precision": 0.8169,
+        "recall": 0.8898,
+        "f1-score": 0.8518,
+        "support": 1870.0
+      },
+      "retail_banking": {
+        "precision": 0.8494,
+        "recall": 0.9012,
+        "f1-score": 0.8745,
+        "support": 1346.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        1256,
+        65,
+        34,
+        16,
+        124
+      ],
+      [
+        218,
+        4538,
+        424,
+        260,
+        39
+      ],
+      [
+        72,
+        166,
+        1754,
+        81,
+        22
+      ],
+      [
+        36,
+        85,
+        55,
+        1664,
+        30
+      ],
+      [
+        87,
+        10,
+        20,
+        16,
+        1213
+      ]
+    ],
+    "gpu_ms_per_complaint_batched": 3.5675
+  }
+}

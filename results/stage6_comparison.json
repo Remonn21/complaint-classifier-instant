@@ -1,0 +1,93 @@
+{
+  "rule": "highest valid macro F1 with median CPU time per complaint at most 300 ms (2 threads)",
+  "cpu": {
+    "threads": 2,
+    "complaints_timed": 200,
+    "machine": "my laptop, not the VPS yet",
+    "speed_note": "RNN times include Keras-on-PyTorch overhead: GRU took 188 ms per complaint through Keras but 22 ms as a plain PyTorch GRU of the same size over 230 steps, and 6 ms over only the 50 real words of a typical complaint. So the RNN times here are much slower than the models really are. The winner doesn't change. Stage 8 measures the real app speed with ONNX."
+  },
+  "laptop_recheck_macro_f1": {
+    "SimpleRNN": 0.7734,
+    "LSTM": 0.815,
+    "GRU": 0.8228,
+    "DistilBERT": 0.8397
+  },
+  "models": {
+    "SimpleRNN": {
+      "macro_f1": 0.7734,
+      "accuracy": 0.7954,
+      "weighted_f1": 0.7978,
+      "macro_precision": 0.7635,
+      "macro_recall": 0.7891,
+      "params": 2593541,
+      "weights_mb": 10.4,
+      "cpu_ms_median": 183.9,
+      "cpu_ms_p95": 373.2
+    },
+    "LSTM": {
+      "macro_f1": 0.815,
+      "accuracy": 0.8259,
+      "weighted_f1": 0.8282,
+      "macro_precision": 0.7987,
+      "macro_recall": 0.8378,
+      "params": 2692229,
+      "weights_mb": 10.8,
+      "cpu_ms_median": 340.1,
+      "cpu_ms_p95": 786.5
+    },
+    "GRU": {
+      "macro_f1": 0.8228,
+      "accuracy": 0.834,
+      "weighted_f1": 0.8361,
+      "macro_precision": 0.8059,
+      "macro_recall": 0.8464,
+      "params": 2659717,
+      "weights_mb": 10.6,
+      "cpu_ms_median": 282.4,
+      "cpu_ms_p95": 569.1
+    },
+    "DistilBERT": {
+      "macro_f1": 0.8397,
+      "accuracy": 0.8486,
+      "weighted_f1": 0.85,
+      "macro_precision": 0.8238,
+      "macro_recall": 0.8593,
+      "params": 66957317,
+      "weights_mb": 267.8,
+      "cpu_ms_median": 82.8,
+      "cpu_ms_p95": 254.2
+    }
+  },
+  "per_class_f1": {
+    "SimpleRNN": {
+      "credit_card": 0.7143,
+      "credit_reporting": 0.8548,
+      "debt_collection": 0.7374,
+      "mortgages_and_loans": 0.7733,
+      "retail_banking": 0.787
+    },
+    "LSTM": {
+      "credit_card": 0.7543,
+      "credit_reporting": 0.8604,
+      "debt_collection": 0.7858,
+      "mortgages_and_loans": 0.8235,
+      "retail_banking": 0.8511
+    },
+    "GRU": {
+      "credit_card": 0.7644,
+      "credit_reporting": 0.8686,
+      "debt_collection": 0.7965,
+      "mortgages_and_loans": 0.8279,
+      "retail_banking": 0.8568
+    },
+    "DistilBERT": {
+      "credit_card": 0.7939,
+      "credit_reporting": 0.8775,
+      "debt_collection": 0.8005,
+      "mortgages_and_loans": 0.8518,
+      "retail_banking": 0.8745
+    }
+  },
+  "winner": "DistilBERT",
+  "runner_up": "GRU"
+}

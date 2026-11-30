@@ -1,0 +1,197 @@
+{
+  "model": "DistilBERT",
+  "test_complaints": 12286,
+  "cpu_minutes": 5.5,
+  "accuracy": 0.8502,
+  "macro_precision": 0.8264,
+  "macro_recall": 0.865,
+  "macro_f1": 0.8435,
+  "weighted_f1": 0.8515,
+  "valid_macro_f1": 0.8397,
+  "per_class": {
+    "credit_card": {
+      "precision": 0.7514,
+      "recall": 0.867,
+      "f1-score": 0.8051,
+      "support": 1496.0
+    },
+    "credit_reporting": {
+      "precision": 0.9325,
+      "recall": 0.8245,
+      "f1-score": 0.8752,
+      "support": 5480.0
+    },
+    "debt_collection": {
+      "precision": 0.7745,
+      "recall": 0.8296,
+      "f1-score": 0.8011,
+      "support": 2095.0
+    },
+    "mortgages_and_loans": {
+      "precision": 0.8179,
+      "recall": 0.8888,
+      "f1-score": 0.8519,
+      "support": 1870.0
+    },
+    "retail_banking": {
+      "precision": 0.8555,
+      "recall": 0.9152,
+      "f1-score": 0.8843,
+      "support": 1345.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      1297,
+      52,
+      32,
+      13,
+      102
+    ],
+    [
+      248,
+      4518,
+      409,
+      258,
+      47
+    ],
+    [
+      71,
+      177,
+      1738,
+      83,
+      26
+    ],
+    [
+      31,
+      88,
+      56,
+      1662,
+      33
+    ],
+    [
+      79,
+      10,
+      9,
+      16,
+      1231
+    ]
+  ],
+  "confidence_bins": [
+    {
+      "from": 0,
+      "to": 0.5,
+      "complaints": 420,
+      "share": 0.0342,
+      "accuracy": 0.4571
+    },
+    {
+      "from": 0.5,
+      "to": 0.7,
+      "complaints": 1503,
+      "share": 0.1223,
+      "accuracy": 0.5602
+    },
+    {
+      "from": 0.7,
+      "to": 0.9,
+      "complaints": 2458,
+      "share": 0.2001,
+      "accuracy": 0.7514
+    },
+    {
+      "from": 0.9,
+      "to": 1.0,
+      "complaints": 7905,
+      "share": 0.6434,
+      "accuracy": 0.957
+    }
+  ],
+  "near_copies": {
+    "share_similarity_0.9_or_more": 0.1961,
+    "share_similarity_0.8_or_more": 0.25,
+    "macro_f1_all_test": 0.8435,
+    "macro_f1_without_near_copies": 0.843,
+    "macro_f1_near_copies_only": 0.6376
+  },
+  "hand_written": [
+    {
+      "text": "I was charged twice for the same purchase on my Visa credit card and the bank refuses to refund the duplicate charge.",
+      "expected": "credit_card",
+      "dataset_style": "charged twice purchase visa credit card bank refuse refund duplicate charge",
+      "raw": {
+        "team": "credit_card",
+        "confidence": 0.932
+      },
+      "styled": {
+        "team": "credit_card",
+        "confidence": 0.972
+      }
+    },
+    {
+      "text": "There is a late payment on my Experian report that is not mine. I disputed it twice and they still did not remove it.",
+      "expected": "credit_reporting",
+      "dataset_style": "late payment experian report mine disputed twice still remove",
+      "raw": {
+        "team": "credit_reporting",
+        "confidence": 0.979
+      },
+      "styled": {
+        "team": "credit_reporting",
+        "confidence": 0.982
+      }
+    },
+    {
+      "text": "A collection agency keeps calling me at work about a medical debt I already paid in full last year.",
+      "expected": "debt_collection",
+      "dataset_style": "collection agency keep calling work medical debt already paid full last year",
+      "raw": {
+        "team": "debt_collection",
+        "confidence": 0.962
+      },
+      "styled": {
+        "team": "debt_collection",
+        "confidence": 0.968
+      }
+    },
+    {
+      "text": "My mortgage servicer added fees to my escrow account and now my monthly payment went up by $300.",
+      "expected": "mortgages_and_loans",
+      "dataset_style": "mortgage servicer added fee escrow account monthly payment went",
+      "raw": {
+        "team": "mortgages_and_loans",
+        "confidence": 0.975
+      },
+      "styled": {
+        "team": "mortgages_and_loans",
+        "confidence": 0.986
+      }
+    },
+    {
+      "text": "My checking account was closed without notice and the bank is holding my direct deposit.",
+      "expected": "retail_banking",
+      "dataset_style": "checking account closed without notice bank holding direct deposit",
+      "raw": {
+        "team": "retail_banking",
+        "confidence": 0.925
+      },
+      "styled": {
+        "team": "retail_banking",
+        "confidence": 0.983
+      }
+    },
+    {
+      "text": "A debt collector reported an old debt to the credit bureaus and it lowered my score.",
+      "expected": "debt_collection or credit_reporting",
+      "dataset_style": "debt collector reported old debt credit bureau lowered score",
+      "raw": {
+        "team": "debt_collection",
+        "confidence": 0.818
+      },
+      "styled": {
+        "team": "debt_collection",
+        "confidence": 0.87
+      }
+    }
+  ]
+}
